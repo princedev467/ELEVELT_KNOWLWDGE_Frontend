@@ -11,13 +11,13 @@ function Auth(props) {
 
   const [type, setType] = useState('login');
   const [otptype, setOtpType] = useState('signup')
-  
- const {Instructor}= useParams()
-//  console.log(Instructor);
- 
+
+  const { Instructor } = useParams()
+  //  console.log(Instructor);
+
   const navigate = useNavigate()
 
-  const dispatch=useDispatch()
+  const dispatch = useDispatch()
 
   useEffect(() => {
 
@@ -107,10 +107,10 @@ function Auth(props) {
     onSubmit: async values => {
       console.log(values);
       if (type === 'signup') {
-        const res = await dispatch(addRegister({...values,role:Instructor?Instructor:'user'}));
+        const res = await dispatch(addRegister({ ...values, role: Instructor ? Instructor : 'user' }));
 
         localStorage.setItem('email', values.email)
-        Instructor?localStorage.setItem('role', 'Instructor'):localStorage.setItem('role', 'user')
+        Instructor ? localStorage.setItem('role', 'Instructor') : localStorage.setItem('role', 'user')
         if (res.type === 'auth/addRegister/fulfilled') {
           setType('verify OTP')
 
@@ -119,17 +119,17 @@ function Auth(props) {
 
       } else if (type === 'forgotPassword') {
 
-  const res = await dispatch(forgetPassword(values));
+        const res = await dispatch(forgetPassword(values));
 
-  localStorage.setItem('email', values.email);
-  if (res.type === 'auth/forgetPassword/fulfilled') {
-  
-    setType('verify OTP');       
-  
-    setOtpType('forgotPassword');
-  
-  }
-} else if (type === 'verify OTP') {
+        localStorage.setItem('email', values.email);
+        if (res.type === 'auth/forgetPassword/fulfilled') {
+
+          setType('verify OTP');
+
+          setOtpType('forgotPassword');
+
+        }
+      } else if (type === 'verify OTP') {
         const res = await dispatch(userVerify({ email: localStorage.getItem("email"), OTP: values.OTP }))
 
         console.log(res);
@@ -156,16 +156,16 @@ function Auth(props) {
       } else if (type === 'login') {
         const res = await dispatch(userLogin(values));
 
-          //login type Instructor
-        if (res.type === 'auth/userLogin/fulfilled' && res.payload.role==='Instructor') {
+        //login type Instructor
+        if (res.type === 'auth/userLogin/fulfilled' && res.payload.role === 'Instructor') {
 
 
           navigate('/Instructor_Dashboard');
 
 
 
-            //login type user
-        }else  if (res.type === 'auth/userLogin/fulfilled' && res.payload.role==='user') {
+          //login type user
+        } else if (res.type === 'auth/userLogin/fulfilled' && res.payload.role === 'user') {
 
           navigate('/');
         }
@@ -183,9 +183,9 @@ function Auth(props) {
 
   const handleGoogle = () => {
     try {
-      
+
       // window.location.href = 'http://localhost:2022/api/v1/user/auth/google'
-       window.location.href = 'https://elevelt-knowlwdge-backend.vercel.app/api/v1/user/auth/google'
+      window.location.href = 'https://elevelt-knowlwdge-backend.vercel.app/api/v1/user/auth/google'
 
     } catch (error) {
       console.log(error);
@@ -193,13 +193,13 @@ function Auth(props) {
     }
   }
 
-  const handleFacebook= ()=>{
+  const handleFacebook = () => {
     try {
       // window.location.href='http://localhost:2022/api/v1/user/auth/facebook'
-       window.location.href = 'https://elevelt-knowlwdge-backend.vercel.app/api/v1/user/auth/facebook'
+      window.location.href = 'https://elevelt-knowlwdge-backend.vercel.app/api/v1/user/auth/facebook'
 
     } catch (error) {
-        console.log(error);
+      console.log(error);
     }
   }
   {
@@ -247,9 +247,9 @@ function Auth(props) {
                   <img src="/assets/images/element/03.svg" className="h-40px mb-2" alt />
                   <h2>
                     {
-                      Instructor?'Instructor Acoount':`${type} for your account!`
+                      Instructor ? 'Instructor Acoount' : `${type} for your account!`
                     }
-                 </h2>
+                  </h2>
                   <p className="lead mb-4">Nice to see you! Please {type} with your account.</p>
                   {/* Form START */}
 
@@ -326,6 +326,8 @@ function Auth(props) {
                                 />
 
                               </div>
+
+                              
                               {
                                 errors.password && touched.password ? <span style={{ color: 'red' }}> {errors.password}</span> : ''
                               }
@@ -436,7 +438,7 @@ function Auth(props) {
                     </div>
                     {/* Social btn */}
                     <div className="col-xxl-6 d-grid">
-                      <a href="#" onClick={handleFacebook}className="btn bg-facebook mb-0"><i className="fab fa-fw fa-facebook-f me-2" />Signup with Facebook</a>
+                      <a href="#" onClick={handleFacebook} className="btn bg-facebook mb-0"><i className="fab fa-fw fa-facebook-f me-2" />Signup with Facebook</a>
                     </div>
                   </div>
                   {/* Sign up link */}

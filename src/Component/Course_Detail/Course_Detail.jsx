@@ -30,7 +30,7 @@ import { useAddReviewMutation, useDeleteReviewMutation, useGetReviewQuery, useUp
 
 function Course_Detail(props) {
   const themeData = useContext(ThemeContext);
-  // console.log(themeData);
+  // //console.log(themeData);
 
 
   const { value } = useCountUp({
@@ -100,14 +100,14 @@ function Course_Detail(props) {
   const enrollmentData = enroll?.data?.find((v) => v.user_id === auth?.auth?._id) || null;
 
   const handleLoadedMetadata = async (e, content_id, section_id) => {
-    // console.log("Duration:", e.target.duration);
+    // //console.log("Duration:", e.target.duration);
 
     const duration = e.target.duration
     const currenttime = localStorage.getItem(id);
-    // console.log(currenttime);
+    // //console.log(currenttime);
 
     const percentage = (currenttime / duration) * 100;
-    // console.log(percentage);
+    // //console.log(percentage);
 
 
     setDurations((prev) => ({
@@ -162,11 +162,11 @@ function Course_Detail(props) {
 
 
   const handleCart = (val) => {
-    console.log(val);
+    //console.log(val);
 
 
     if (!auth?.auth?._id) {
-      console.log("user not logged");
+      //console.log("user not logged");
 
       return
     }
@@ -174,13 +174,13 @@ function Course_Detail(props) {
 
     let cartUser = cartData?.find((v) => v.user_id === auth.auth._id)
 
-    console.log(cartUser);
+    //console.log(cartUser);
 
 
     let existData = cartUser?.items?.some((v) => v.course === val._id);
 
     if (existData) {
-      console.log("you data already exist in cart");
+      //console.log("you data already exist in cart");
       return
     }
 
@@ -190,7 +190,7 @@ function Course_Detail(props) {
       price: val.price,
     });
 
-    console.log(ItemsData);
+    //console.log(ItemsData);
 
     //if user alredy exist obly
     if (cartUser) {
@@ -227,7 +227,7 @@ function Course_Detail(props) {
     );
 
     const percentage = totalLectures > 0 ? Math.round((completedLectures.length / totalLectures) * 100) : 0;
-    console.log(percentage);
+    //console.log(percentage);
     
     return percentage === 100;
   });
@@ -235,7 +235,7 @@ function Course_Detail(props) {
 
  
   const handleCertificate = async (course_id) => {
-    console.log(course_id);
+    //console.log(course_id);
 
     try {
       const certificate = await addCertificate({
@@ -245,12 +245,12 @@ function Course_Detail(props) {
         grade: "A+"
       }).unwrap();
 
-      console.log(certificate);
+      //console.log(certificate);
 
       window.location.href = certificate.data;
 
     } catch (error) {
-      console.log(error);
+      //console.log(error);
     }
 
   }
@@ -266,7 +266,7 @@ function Course_Detail(props) {
     },
     enableReinitialize: true,
     onSubmit: async (values) => {
-      console.log(values);
+      //console.log(values);
 
       let course_id = course?.find((v) => v?._id === id)
 
@@ -300,7 +300,7 @@ function Course_Detail(props) {
 
 
   let filterReview = reviewData?.data?.filter((v) => v?.course === id);
-  console.log(filterReview);
+  //console.log(filterReview);
 
   let totalStars = 5;
 
@@ -324,7 +324,7 @@ function Course_Detail(props) {
     stars: star,
     progress: totalReviews > 0 ? (ratingCount[star] / totalReviews) * 100 : 0,
   }));
-  // console.log(ratingProgress);
+  // //console.log(ratingProgress);
 
 
   const { handleSubmit, handleChange, handleBlur, values, errors, touched } = formik
