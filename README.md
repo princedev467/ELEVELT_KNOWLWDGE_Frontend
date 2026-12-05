@@ -19,7 +19,7 @@
 
 
 </div>
-# <div align="center">🚀 Elevelt Knowledge</div>
+# <div align="center">🚀 Elevate Knowledge</div>
 
 <div align="center">
 
@@ -45,7 +45,7 @@
 
 # 📖 About The Project
 
-**Elevelt Knowledge** is a modern Full Stack Ed-Tech platform built using **React 19**, **Vite 7**, **Redux Toolkit**, **Material UI v7**, and **Socket.io**.
+**Elevate Knowledge** is a modern Full Stack Ed-Tech platform built using **React 19**, **Vite 7**, **Redux Toolkit**, **Material UI v7**, and **Socket.io**.
 
 The platform allows students to:
 
