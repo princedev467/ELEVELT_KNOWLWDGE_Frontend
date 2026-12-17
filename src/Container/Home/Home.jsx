@@ -178,7 +178,7 @@ function Home(props) {
                   <path d="M10.717,4.757 L14.440,-0.001 L14.215,6.023 L20.142,4.757 L16.076,9.228 L21.435,12.046 L15.430,12.873 L17.713,18.457 L12.579,15.252 L10.717,20.988 L8.856,15.252 L3.722,18.457 L6.005,12.873 L-0.000,12.046 L5.359,9.228 L1.292,4.757 L7.220,6.023 L6.995,-0.001 L10.717,4.757 Z" />
                 </svg>
               </figure>
-              <h1 className={`${isDark ? 'text-white' : ''} mb-0 display-6`}>Limitless learning at your
+              <h1 className={`${isDark ? 'text-white' : ''} mb-0 display-6`}>Limitless learning at your{' '}
                 <span className="position-relative">fingertips
                   <span className="position-absolute top-50 start-50 translate-middle ms-3 z-index-n1">
                     <svg width="300px" height="62.1px" enableBackground="new 0 0 366 62.1" viewBox="0 0 366 62.1" xmlns="http://www.w3.org/2000/svg">
@@ -187,7 +187,7 @@ function Home(props) {
                   </span>
                 </span>
               </h1>
-              <p className="my-4 lead">Online learning and teaching marketplace with 5K+ courses &amp; 10M students. Taught by experts to help you acquire new skills.</p>
+              <p className="my-4 lead">An online learning platform with video courses, quizzes and certificates. Learn from expert instructors and build new skills at your own pace.</p>
               <ul className="list-inline position-relative justify-content-center justify-content-lg-start mb-4">
                 <li className="list-inline-item me-2"> <i className={`bi bi-patch-check-fill ${isDark ? 'text-white' : ''}h6 me-1`} />Learn with experts</li>
                 <li className="list-inline-item me-2"> <i className={`bi bi-patch-check-fill ${isDark ? 'text-white' : ''}h6 me-1`} />Get certificate</li>
@@ -251,7 +251,7 @@ function Home(props) {
                 </div>
               </div>
               <div className="p-3 bg-success d-inline-block rounded-4 shadow-lg position-absolute top-50 end-0 translate-middle-y mt-n7 z-index-1 d-none d-md-block" style={{ background: 'url(assets/images/pattern/01.png) no-repeat center center', backgroundSize: 'cover' }}>
-                <p className="text-white">Our daily new students</p>
+                <p className="text-white">Start learning today</p>
                 <ul className="avatar-group mb-0">
                   <li className="avatar avatar-sm">
                     <img className="avatar-img rounded-circle border-white" src="assets/images/avatar/01.jpg" alt="avatar" />
@@ -267,7 +267,7 @@ function Home(props) {
                   </li>
                   <li className="avatar avatar-sm">
                     <div className="avatar-img rounded-circle border-white bg-primary">
-                      <span className="text-white position-absolute top-50 start-50 translate-middle small">1K+</span>
+                      <span className="text-white position-absolute top-50 start-50 translate-middle small">New</span>
                     </div>
                   </li>
                 </ul>
@@ -288,10 +288,9 @@ function Home(props) {
                 <span className="display-6 lh-1 text-warning mb-0"><i className="fas fa-tv" /></span>
                 <div className="ms-4 h6 fw-normal">
                   <div className="d-flex">
-                    <h5 className={`${isDark ? 'text-white' : ''} purecounter mb-0 fw-bold`} data-purecounter-start={0} data-purecounter-end={10} data-purecounter-delay={200}>0</h5>
-                    <span className={`${isDark ? 'text-white' : ''} mb-0 h5`}>K</span>
+                    <h5 className={`${isDark ? 'text-white' : ''} mb-0 fw-bold`}>Online Courses</h5>
                   </div>
-                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Online Courses</p>
+                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Video lessons &amp; quizzes</p>
                 </div>
               </div>
             </div>
@@ -300,10 +299,9 @@ function Home(props) {
                 <span className="display-6 lh-1 text-blue mb-0"><i className="fas fa-user-tie" /></span>
                 <div className="ms-4 h6 fw-normal">
                   <div className="d-flex">
-                    <h5 className={`${isDark ? 'text-white' : ''} purecounter mb-0 fw-bold`} data-purecounter-start={0} data-purecounter-end={200} data-purecounter-delay={200}>0</h5>
-                    <span className={`${isDark ? 'text-white' : ''} mb-0 h5`}>+</span>
+                    <h5 className={`${isDark ? 'text-white' : ''} mb-0 fw-bold`}>Expert Tutors</h5>
                   </div>
-                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Expert Tutors</p>
+                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Learn from instructors</p>
                 </div>
               </div>
             </div>
@@ -312,10 +310,9 @@ function Home(props) {
                 <span className="display-6 lh-1 text-purple mb-0"><i className="fas fa-user-graduate" /></span>
                 <div className="ms-4 h6 fw-normal">
                   <div className="d-flex">
-                    <h5 className={`${isDark ? 'text-white' : ''} purecounter mb-0 fw-bold `} data-purecounter-start={0} data-purecounter-end={60} data-purecounter-delay={200}>0</h5>
-                    <span className={`${isDark ? 'text-white' : ''} mb-0 h5 `}>K+</span>
+                    <h5 className={`${isDark ? 'text-white' : ''} mb-0 fw-bold`}>Learn Anywhere</h5>
                   </div>
-                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Online Students</p>
+                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Study on any device</p>
                 </div>
               </div>
             </div>
@@ -324,10 +321,9 @@ function Home(props) {
                 <span className="display-6 lh-1 text-info mb-0"><i className="bi bi-patch-check-fill" /></span>
                 <div className="ms-4 h6 fw-normal">
                   <div className="d-flex">
-                    <h5 className={`${isDark ? 'text-white' : ''} purecounter mb-0 fw-bold`} data-purecounter-start={0} data-purecounter-end={6} data-purecounter-delay={300}>0</h5>
-                    <span className={`${isDark ? 'text-white' : ''} mb-0 h5 `}>K+</span>
+                    <h5 className={`${isDark ? 'text-white' : ''} mb-0 fw-bold`}>Certificates</h5>
                   </div>
-                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Certified Courses</p>
+                  <p className={`${isDark ? 'text-white' : ''} mb-0`}>Earn on completion</p>
                 </div>
               </div>
             </div>
