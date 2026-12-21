@@ -464,8 +464,7 @@ Page content START */}
                     {/* Body */}
                     <div className="card-body">
                       {/* Title */}
-                      <h5 className="card-title text-white mb-2">Access 25K Online courses from 120
-                        institutions, Start today!</h5>
+                      <h5 className="card-title text-white mb-2">Access online courses with video lessons, quizzes and certificates — start today!</h5>
                       <p className="text-white text-opacity-75">Here is the description of premium
                         features which will allow users to get benefits and save a lot of money</p>
                       {/* Button */}
