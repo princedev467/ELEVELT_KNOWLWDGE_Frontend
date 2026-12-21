@@ -22,7 +22,7 @@ Main part START */}
             <li className="list-group-item h6 fw-light d-flex"><i className="fas fa-check-circle fa-fw text-success me-2" />Actionable learning functionality</li>
             <li className="list-group-item h6 fw-light d-flex"><i className="fas fa-check-circle fa-fw text-success me-2" />No communication gap</li>
             <li className="list-group-item h6 fw-light d-flex"><i className="fas fa-check-circle fa-fw text-success me-2" />Better addressable of group level issue</li>
-            <li className="list-group-item h6 fw-light d-flex"><i className="fas fa-check-circle fa-fw text-success me-2" />Unlimited access to 5K+ Courses</li>
+            <li className="list-group-item h6 fw-light d-flex"><i className="fas fa-check-circle fa-fw text-success me-2" />Access to online courses with quizzes and certificates</li>
           </ul>
           {/* Client slider START */}
           <div className="row justify-content-center">
