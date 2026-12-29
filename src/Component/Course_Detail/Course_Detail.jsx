@@ -366,8 +366,7 @@ Page intro START */}
                     prevailed. Mr feeling does chiefly cordial in do.</p>
                   {/* Content */}
                   <ul className="list-inline mb-0">
-                    <li className="list-inline-item h6 me-3 mb-1 mb-sm-0"><i className="fas fa-star text-warning me-2" />4.5/5.0</li>
-                    <li className="list-inline-item h6 me-3 mb-1 mb-sm-0"><i className="fas fa-user-graduate text-orange me-2" />12k Enrolled</li>
+                    <li className="list-inline-item h6 me-3 mb-1 mb-sm-0"><i className="fas fa-star text-warning me-2" />{coursereview?.length ? `${avarageRating.toFixed(1)}/5.0 (${coursereview.length} ${coursereview.length === 1 ? 'review' : 'reviews'})` : 'No reviews yet'}</li>
                     <li className="list-inline-item h6 me-3 mb-1 mb-sm-0"><i className="fas fa-signal text-success me-2" />All levels</li>
                     <li className="list-inline-item h6 me-3 mb-1 mb-sm-0"><i className="bi bi-patch-exclamation-fill text-danger me-2" />Last updated 09/2021</li>
                     <li className="list-inline-item h6 mb-0"><i className="fas fa-globe text-info me-2" />English</li>
@@ -1343,22 +1342,7 @@ Listed courses START */}
                         </div>
                         <div className="card-body">
                           {/* Badge and icon */}
-                          <div className="d-flex justify-content-between">
-                            {/* Rating and info */}
-                            <ul className="list-inline hstack gap-2 mb-0">
-                              {/* Info */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-orange bg-opacity-10 text-orange rounded-circle">
-                                  <i className="fas fa-user-graduate" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">9.1k</span>
-                              </li>
-                              {/* Rating */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-warning bg-opacity-15 text-warning rounded-circle">
-                                  <i className="fas fa-star" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">4.5</span>
-                              </li>
-                            </ul>
+                          <div className="d-flex justify-content-end">
                             {/* Avatar */}
                             <div className="avatar avatar-sm">
                               <img className="avatar-img rounded-circle" src="../assets/images/avatar/09.jpg" alt="avatar" />
@@ -1401,22 +1385,7 @@ Listed courses START */}
                         </div>
                         <div className="card-body">
                           {/* Badge and icon */}
-                          <div className="d-flex justify-content-between">
-                            {/* Rating and info */}
-                            <ul className="list-inline hstack gap-2 mb-0">
-                              {/* Info */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-orange bg-opacity-10 text-orange rounded-circle">
-                                  <i className="fas fa-user-graduate" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">2.5k</span>
-                              </li>
-                              {/* Rating */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-warning bg-opacity-15 text-warning rounded-circle">
-                                  <i className="fas fa-star" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">3.6</span>
-                              </li>
-                            </ul>
+                          <div className="d-flex justify-content-end">
                             {/* Avatar */}
                             <div className="avatar avatar-sm">
                               <img className="avatar-img rounded-circle" src="../assets/images/avatar/07.jpg" alt="avatar" />
@@ -1458,22 +1427,7 @@ Listed courses START */}
                         </div>
                         <div className="card-body">
                           {/* Badge and icon */}
-                          <div className="d-flex justify-content-between">
-                            {/* Rating and info */}
-                            <ul className="list-inline hstack gap-2 mb-0">
-                              {/* Info */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-orange bg-opacity-10 text-orange rounded-circle">
-                                  <i className="fas fa-user-graduate" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">6k</span>
-                              </li>
-                              {/* Rating */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-warning bg-opacity-15 text-warning rounded-circle">
-                                  <i className="fas fa-star" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">3.8</span>
-                              </li>
-                            </ul>
+                          <div className="d-flex justify-content-end">
                             {/* Avatar */}
                             <div className="avatar avatar-sm">
                               <img className="avatar-img rounded-circle" src="../assets/images/avatar/05.jpg" alt="avatar" />
@@ -1515,22 +1469,7 @@ Listed courses START */}
                         </div>
                         <div className="card-body">
                           {/* Badge and icon */}
-                          <div className="d-flex justify-content-between">
-                            {/* Rating and info */}
-                            <ul className="list-inline hstack gap-2 mb-0">
-                              {/* Info */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-orange bg-opacity-10 text-orange rounded-circle">
-                                  <i className="fas fa-user-graduate" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">15k</span>
-                              </li>
-                              {/* Rating */}
-                              <li className="list-inline-item d-flex justify-content-center align-items-center">
-                                <div className="icon-md bg-warning bg-opacity-15 text-warning rounded-circle">
-                                  <i className="fas fa-star" /></div>
-                                <span className="h6 fw-light ms-2 mb-0">4.8</span>
-                              </li>
-                            </ul>
+                          <div className="d-flex justify-content-end">
                             {/* Avatar */}
                             <div className="avatar avatar-sm">
                               <img className="avatar-img rounded-circle" src="../assets/images/avatar/02.jpg" alt="avatar" />
